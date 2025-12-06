@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: telegram-journal-bot
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
