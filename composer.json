@@ -1,0 +1,7 @@
+{
+  "name": "telegram/journal-bot",
+  "description": "Simple Telegram bot for Render.com",
+  "require": {
+    "php": ">=7.4"
+  }
+}
